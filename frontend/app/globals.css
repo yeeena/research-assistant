@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  @apply box-border;
+}
+
+html {
+  @apply scroll-smooth;
+}
+
+body {
+  @apply bg-gray-950 text-white;
+}
+
+/* Markdown rendering for analysis results */
+.prose {
+  @apply text-gray-300;
+}
+
+.prose h1,
+.prose h2,
+.prose h3,
+.prose h4 {
+  @apply text-white;
+}
+
+.prose p {
+  @apply mb-2;
+}
+
+.prose li {
+  @apply ml-4;
+}
+
+.prose code {
+  @apply bg-gray-800 px-1 py-0.5 rounded text-orange-200 text-sm;
+}
+
+.prose strong {
+  @apply text-white font-semibold;
+}
+
+.prose a {
+  @apply text-blue-400 hover:text-blue-300;
+}
